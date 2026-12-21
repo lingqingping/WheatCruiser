@@ -1,0 +1,29 @@
+{
+  "ridge_logspace": [
+    -4,
+    4,
+    30
+  ],
+  "subset_sizes": [
+    5,
+    10,
+    20,
+    30
+  ],
+  "cars_iterations": 50,
+  "cars_pls_components": 5,
+  "cars_seed_base": 30261028,
+  "pls_components": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    12,
+    16,
+    20,
+    30
+  ],
+  "bootstrap_seed": 42,
+  "bootstrap_draws": 10000
+}
